@@ -5,7 +5,8 @@ This is the wiki for Ado - a base system for realtime RESTful applications based
 We strive for detailed documentation. Still we need some place for documents which may go to the documentation but are not ready yet or do not belong there
 
 # ROADMAP
-On the [ROADMAP]  page we will start putting together some TODOs in order of priority.
+On the [ROADMAP](ROADMAP)  page we will start putting together some TODOs in order of priority.
+Each of them will have an issue assigned to someone of the core team
 # AUTHOR
 
 Krasimir Berov
