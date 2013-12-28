@@ -1,17 +1,14 @@
-
 This is the wiki for Ado - a base system for realtime RESTful applications based on Mojolicious. 
 
 We strive for detailed documentation. Still we need some place for documents which may go to the documentation but are not ready yet or do not belong there
 
-=head1 L<ROADMAP>
-Here we will start putting together some TODOs in order of priority.
-
-
-=head1 AUTHOR
+# ROADMAP
+On the [ROADMAP](ROADMAP) page we will start putting together some TODOs in order of priority.
+# AUTHOR
 
 Krasimir Berov
 
-=head1 COPYRIGHT AND LICENSE
+# COPYRIGHT AND LICENSE
 
 Copyright 2013 Krasimir Berov
 
@@ -23,6 +20,4 @@ modifications are open source. However, software that includes
 the license may release under a different license.
 
 See http://opensource.org/licenses/lgpl-3.0.html for more information.
-
-=cut
 
