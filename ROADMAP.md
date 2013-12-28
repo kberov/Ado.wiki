@@ -6,6 +6,6 @@ follow them strictly
 
 1. Stabilize the Ado Core
 
-1. 1. Finish the Build system based on Module::Build [Ado::Build](https://github.com/kberov/Ado/blob/master/lib/Ado/Build.pm) and [Ado::BuildPlugin](https://github.com/kberov/Ado/blob/master/lib/Ado/BuildPlugin.pm).
+ 1. Finish the Build system based on Module::Build [Ado::Build](https://github.com/kberov/Ado/blob/master/lib/Ado/Build.pm) and [Ado::BuildPlugin](https://github.com/kberov/Ado/blob/master/lib/Ado/BuildPlugin.pm).
 
-1. 1. Make sure we have descent/enough test coverage and agree on a minimum percentage.
+ 1. Make sure we have descent/enough test coverage and agree on a minimum percentage.
