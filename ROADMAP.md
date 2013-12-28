@@ -9,6 +9,8 @@ follow them strictly
  1. Finish the Build system based on Module::Build [Ado::Build](https://github.com/kberov/Ado/blob/master/lib/Ado/Build.pm) and [Ado::BuildPlugin](https://github.com/kberov/Ado/blob/master/lib/Ado/BuildPlugin.pm).
 
  1. Make sure we have descent/enough test coverage and agree on a minimum percentage.
+ 1. Keep Ado Core small - no unneeded functionality - **Everything is a plugin**.
+
 
 1. Implement [Ado::Plugin::Mess](https://github.com/kberov/Ado-Plugin-Mess) and make sure it can be a reference implementation of an Ado::Plugin.
 
