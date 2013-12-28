@@ -11,3 +11,5 @@ follow them strictly
  1. Make sure we have descent/enough test coverage and agree on a minimum percentage.
 
 1. Implement [Ado::Plugin::Mess](https://github.com/kberov/Ado-Plugin-Mess) and make sure it can be a reference implementation of an Ado::Plugin.
+
+1. Implement in Ado Core an Ado::Command::generate::plugin so development of a plugin can be boosted as much as possible.
