@@ -4,4 +4,4 @@ This list is subject to constant change.
 1. Establish [Lean Development practices](https://en.wikipedia.org/wiki/Lean_software_development) and
 follow them strictly
 
-1. Finish the Build system based on Module::Build.
+1. Finish the Build system based on Module::Build [Ado::Build](https://github.com/kberov/Ado/blob/master/lib/Ado/Build.pm) and [Ado::BuildPlugin](https://github.com/kberov/Ado/blob/master/lib/Ado/BuildPlugin.pm).
