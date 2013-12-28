@@ -1,2 +1,4 @@
 This is the list of major task that we plan to complete in order of priority.
-This list is subject to constant change,
+This list is subject to constant change.
+1. Establish [Lean Development practices](https://en.wikipedia.org/wiki/Lean_software_development) and
+follow them strictly
