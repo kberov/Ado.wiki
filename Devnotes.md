@@ -4,7 +4,10 @@
 
 We do not ignore log files. We rather tell git to assume they are unchanged.
 
-`git update-index --assume-unchanged log/development.log`
+`
+echo >log/development.log;
+git update-index --assume-unchanged log/development.log
+`
 
 Other files are better to be ignored.
 For details see [Ignoring versioned files](https://help.github.com/articles/ignoring-files#ignoring-versioned-files)
