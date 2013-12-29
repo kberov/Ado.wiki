@@ -25,15 +25,10 @@ Vim, Sublime Text, jEdit (all of them with a ctags plugin). the ctags toll must 
 
 1. Add some aliases for often used commands in your ./.bashrc
 
-`
  
- alias t='./Build test --verbose 1 --test_files'
- 
- #then in the terminal
- 
- t t/pod*
- 
- #or just
- 
- t
-`
+    alias t='./Build test --verbose 1 --test_files'
+    #then in the terminal
+    t t/pod*
+    #or just
+     t
+
