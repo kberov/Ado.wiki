@@ -19,12 +19,10 @@ The following tools are needed:
 Vim, Sublime Text, jEdit (all of them with a ctags plugin). The ctags tooll must be installed. Eclipse with the EPIC - [Perl Editor and IDE for Eclipse](http://www.epic-ide.org/) is also fine.
 
 1. For running author tests set the $TEST_AUTHOR environment variable in your ~/.bashrc:
-
-`export TEST_AUTHOR=1`
+<pre>export TEST_AUTHOR=1</pre>
  And install the 'recommended' dependencies.
 
 1. Add some aliases for often used commands in your ./.bashrc
-
 <pre>
     alias t='./Build test --verbose 1 --test_files'
     #then in the terminal
@@ -35,7 +33,6 @@ Vim, Sublime Text, jEdit (all of them with a ctags plugin). The ctags tooll must
 
 1. When preparing a release for CPAN unset $ENV{TEST_AUTHOR} to generate META.json and META.yml
 that require fewer dependencies.
-
 <pre>
 TEST_AUTHOR=0 ./Build dist
 </pre> 
