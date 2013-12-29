@@ -7,6 +7,10 @@ We strive for detailed documentation. Still we need some place for documents whi
 # ROADMAP
 On the [ROADMAP](./wiki/ROADMAP)  page we will start putting together some TODOs in order of priority.
 Each of them will have an issue assigned to someone of the core team
+
+#How to develop for Ado
+In the [DevNotes](./wiki/DevNotes) page we will put short recipes on what and how we do when developing Ado and Ado plugins.
+
 # AUTHOR
 
 Krasimir Berov
