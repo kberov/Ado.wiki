@@ -31,7 +31,9 @@ Vim, Sublime Text, jEdit (all of them with a ctags plugin). The ctags tooll must
      t
 </pre>
 
-1. When preparing a release for CPAN unset $ENV{TEST_AUTHOR} to generate META.json and META.yml
+## Releasing to CPAN
+
+When preparing a release for CPAN unset $ENV{TEST_AUTHOR} to generate META.json and META.yml
 that require fewer dependencies.
 <pre>
 TEST_AUTHOR=0 ./Build dist
