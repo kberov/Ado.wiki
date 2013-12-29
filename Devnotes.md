@@ -12,6 +12,8 @@ For details see [Ignoring versioned files](https://help.github.com/articles/igno
 
 ## Setting up a development Environment
 
+_Note! We assume a Unix environment mostly a Debian-like distributuion._
+
 If you want to be one of the authors of Ado you need to have a toolset.
 The following tools are needed:
 
