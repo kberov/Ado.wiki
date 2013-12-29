@@ -12,13 +12,13 @@ For details see [Ignoring versioned files](https://help.github.com/articles/igno
 
 ## Setting up a development Environment
 
-_Note! We assume a Unix environment mostly a Debian-like distributuion._
+_**Note! We assume a Unix environment mostly a Debian-like distribution.**_
 
 If you want to be one of the authors of Ado you need to have a toolset.
 The following tools are needed:
 
 1. A decent text editor. Any of the following should work for you depending on your preferences:
-Vim, Sublime Text, jEdit (all of them with a ctags plugin). The ctags tooll must be installed. Eclipse with the EPIC - [Perl Editor and IDE for Eclipse](http://www.epic-ide.org/) is also fine.
+Vim, Sublime Text, jEdit (all of them with a ctags plugin). The ctags tool must be installed. Eclipse with the EPIC - [Perl Editor and IDE for Eclipse](http://www.epic-ide.org/) is also fine.
 
 1. For running author tests set the $TEST_AUTHOR environment variable in your ~/.bashrc:
 <pre>export TEST_AUTHOR=1</pre>
