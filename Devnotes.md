@@ -1,16 +1,5 @@
 # Some notes on Ado development
 
-## To ignore or not to ignore some files?
-
-Since version 0.23 we ignore log files.
-In some cases you may wan to temporarily ignore some files
-<pre>
-git update-index --assume-unchanged etc/plugins/my_plugin.conf
-git update-index --assume-unchanged etc/ado.conf
-</pre>
-
-For details see [Ignoring versioned files](https://help.github.com/articles/ignoring-files#ignoring-versioned-files)
-
 ## Setting up a development Environment
 
 _**Note! We assume a Unix environment mostly a Debian-like distribution.**_
@@ -33,6 +22,18 @@ Vim, Sublime Text, jEdit (all of them with a ctags plugin). The ctags tool must 
     #or just
      t
 </pre>
+
+
+## To ignore or not to ignore some files?
+
+Since version 0.23 we ignore log files.
+In some cases you may wan to temporarily ignore some files
+<pre>
+git update-index --assume-unchanged etc/plugins/my_plugin.conf
+git update-index --assume-unchanged etc/ado.conf
+</pre>
+
+For details see [Ignoring versioned files](https://help.github.com/articles/ignoring-files#ignoring-versioned-files)
 
 ## Releasing to CPAN
 
