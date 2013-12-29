@@ -2,12 +2,38 @@
 
 ## To ignore or not to ignore some files?
 
-We do not ignore log files. We rather tell git to assume they are unchanged.
-
+Since version 0.23 we ignore log files.
 `
 echo >log/development.log;
 git update-index --assume-unchanged log/development.log
 `
 
-Other files are better to be ignored.
 For details see [Ignoring versioned files](https://help.github.com/articles/ignoring-files#ignoring-versioned-files)
+
+## Setting up a development Environment
+
+If you want to be one of the authors of Ado you need to have a toolset.
+The following tools are needed:
+
+1. A decent text editor. Any of the following should work for you depending on your preferences:
+Vim, Sublime Text, jEdit (all of them with a ctags plugin). the ctags toll must be installed. Eclipse with the EPIC - [Perl Editor and IDE for Eclipse](http://www.epic-ide.org/) is also fine.
+
+1. For running author tests set the $TEST_AUTHOR environment variable in your ~/.bashrc:
+
+`export TEST_AUTHOR=1`
+ And install the 'recommended' dependencies.
+
+1. Add some aliases for often used commands in your ./.bashrc
+
+`
+ 
+ alias t='./Build test --verbose 1 --test_files'
+ 
+ #then in the terminal
+ 
+ t t/pod*
+ 
+ #or just
+ 
+ t
+`
