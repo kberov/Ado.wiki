@@ -12,8 +12,11 @@ Vim, Sublime Text, jEdit (all of them with a ctags plugin). The ctags tool must 
 
 1. For running author tests set the $TEST_AUTHOR environment variable in your ~/.bashrc:
 <pre>export TEST_AUTHOR=1</pre>
- And install the 'recommended' dependencies.
-
+Source your ~/.bashrc or in a new terminal window do:
+<pre>
+    perl Build.PL
+    ./Build installdeps
+</pre>
 1. Add some aliases for often used commands in your ./.bashrc
 <pre>
     alias t='./Build test --verbose 1 --test_files'
