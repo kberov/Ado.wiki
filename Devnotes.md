@@ -1,5 +1,10 @@
 # Some notes on Ado development
 
+## Read Ado::Manual
+
+We assume you are already fmiliar with Mojolicious and you have read Mojolicious::Guides and all its major tutorials.
+Go and read Ado::Manual and everything under it, especially Ado::Manual::Contributing.  
+
 ## Setting up a development Environment
 
 _**Note! We assume a Unix environment mostly a Debian-like distribution.**_
