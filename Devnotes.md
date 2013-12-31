@@ -23,7 +23,8 @@ Source your ~/.bashrc or in a new terminal window do:
     perl Build.PL
     ./Build installdeps
 </pre>
-Write author's tests in addition to regular tests for regular runtime. Put required dependencies for author's tests in Build.PL in $author HASHref in the corresponding section.
+Write author's tests in addition to regular tests for regular runtime. Put required dependencies for author's tests in Build.PL in $author HASHref in the corresponding section. 
+See [Build.PL](https://github.com/kberov/Ado/blob/d5119a94/Build.PL)
  
 1. Add some aliases for often used commands in your ./.bashrc
 <pre>
