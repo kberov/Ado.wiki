@@ -30,7 +30,31 @@ Source your ~/.bashrc or in a new terminal window do:
 </pre>
 Write author's tests in addition to regular tests for regular runtime. Put required dependencies for author's tests in Build.PL in $author HASHref in the corresponding section. 
 See [Build.PL](https://github.com/kberov/Ado/blob/d5119a94/Build.PL)
- 
+
+1. Check if your code is well covered with tests.
+<pre>
+user@mashine:~/dev/Ado$ ./Build testcover --test_files t/ado-build.t 
+Deleting database /home/user/dev/Ado/cover_db
+t/ado-build.t .. ok    
+All tests successful.
+Files=1, Tests=27, 24 wallclock secs ( 0.07 usr  0.00 sys + 21.05 cusr  1.84 csys = 22.96 CPU)
+Result: PASS
+Reading database from /home/user/dev/Ado/cover_db
+
+
+---------------------------- ------ ------ ------ ------ ------ ------ ------
+File                           stmt   bran   cond    sub    pod   time  total
+---------------------------- ------ ------ ------ ------ ------ ------ ------
+blib/lib/Ado/Build.pm          97.5   77.8   57.1  100.0  100.0  100.0   91.9
+Total                          97.5   77.8   57.1  100.0  100.0  100.0   91.9
+---------------------------- ------ ------ ------ ------ ------ ------ ------
+
+
+HTML output written to /home/user/dev/Ado/cover_db/coverage.html
+done.
+</pre> 
+
+
 1. Add some aliases for often used commands in your ./.bashrc
 <pre>
     alias t='./Build test --verbose 1 --test_files'
