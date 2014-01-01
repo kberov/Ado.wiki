@@ -55,13 +55,24 @@ See [Build.PL](https://github.com/kberov/Ado/blob/d5119a94/Build.PL)
 </pre> 
 
 
-1. Add some aliases for often used commands in your ./.bashrc
+1. Add some aliases for often used commands in your ~/.bash_aliases
 <pre>
+    user@mashine:~/dev/Ado$ cat ~/.bash_aliases 
+    alias clear='reset && clear'
     alias t='./Build test --verbose 1 --test_files'
-    #then in the terminal
+    alias test_author='clear;TEST_AUTHOR=1 ./Build distclean; perl Build.PL && t'
+    alias test_user='clear;TEST_AUTHOR=0 ./Build distclean; perl Build.PL && t'
+    alias build_user_dist='clear;TEST_AUTHOR=0 ./Build distclean; perl Build.PL && t \
+    && ./Build dist'
+
+    #then in the terminal..
+    #run all pod tests
     t t/pod*
-    #or just
+    #run all tests
      t
+    #prepare a distribution for uploading to CPAN
+    test_author
+    build_user_dist
 </pre>
 
 
@@ -81,6 +92,7 @@ For details see [Ignoring versioned files](https://help.github.com/articles/igno
 When preparing a release for CPAN unset $ENV{TEST_AUTHOR} to generate META.json and META.yml
 that require fewer dependencies.
 <pre>
-TEST_AUTHOR=0 ./Build dist
+    #see "Add some aliases.." above
+    build_user_dist
 </pre> 
 We may need to make this the default behaviour.
