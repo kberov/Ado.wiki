@@ -71,8 +71,7 @@ See [Build.PL](https://github.com/kberov/Ado/blob/d5119a94/Build.PL)
     #run all tests
      t
     #prepare a distribution for uploading to CPAN
-    test_author
-    build_user_dist
+    test_author && build_user_dist
 </pre>
 
 
