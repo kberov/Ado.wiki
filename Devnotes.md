@@ -5,7 +5,7 @@
 We assume you are already fmiliar with Mojolicious and you have read Mojolicious::Guides and all its major tutorials.
 Go and read Ado::Manual and everything under it, especially Ado::Manual::Contributing.  
 
-## Setting up a development Environment
+## Development Environment
 
 _**Note! We assume a Unix environment mostly a Debian-like distribution.**_
 
@@ -33,25 +33,25 @@ See [Build.PL](https://github.com/kberov/Ado/blob/d5119a94/Build.PL)
 
 1. Check if your code is well covered with tests.
 <pre>
-user@mashine:~/dev/Ado$ ./Build testcover --test_files t/ado-build.t 
-Deleting database /home/user/dev/Ado/cover_db
-t/ado-build.t .. ok    
-All tests successful.
-Files=1, Tests=27, 24 wallclock secs ( 0.07 usr  0.00 sys + 21.05 cusr  1.84 csys = 22.96 CPU)
-Result: PASS
-Reading database from /home/user/dev/Ado/cover_db
+    user@mashine:~/dev/Ado$ ./Build testcover --test_files t/ado-build.t 
+    Deleting database /home/user/dev/Ado/cover_db
+    t/ado-build.t .. ok    
+    All tests successful.
+    Files=1, Tests=27, 24 wallclock secs ( 0.07 usr  0.00 sys + 21.05 cusr  1.84 csys = 22.96 CPU)
+    Result: PASS
+    Reading database from /home/user/dev/Ado/cover_db
 
 
----------------------------- ------ ------ ------ ------ ------ ------ ------
-File                           stmt   bran   cond    sub    pod   time  total
----------------------------- ------ ------ ------ ------ ------ ------ ------
-blib/lib/Ado/Build.pm          97.5   77.8   57.1  100.0  100.0  100.0   91.9
-Total                          97.5   77.8   57.1  100.0  100.0  100.0   91.9
----------------------------- ------ ------ ------ ------ ------ ------ ------
-
-
-HTML output written to /home/user/dev/Ado/cover_db/coverage.html
-done.
+    ---------------------------- ------ ------ ------ ------ ------ ------ ------
+    File                           stmt   bran   cond    sub    pod   time  total
+    ---------------------------- ------ ------ ------ ------ ------ ------ ------
+    blib/lib/Ado/Build.pm          97.5   77.8   57.1  100.0  100.0  100.0   91.9
+    Total                          97.5   77.8   57.1  100.0  100.0  100.0   91.9
+    ---------------------------- ------ ------ ------ ------ ------ ------ ------
+    
+    
+    HTML output written to /home/user/dev/Ado/cover_db/coverage.html
+    done.
 </pre> 
 
 
