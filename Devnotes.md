@@ -74,7 +74,6 @@ See [Build.PL](https://github.com/kberov/Ado/blob/d5119a94/Build.PL)
     test_author && build_user_dist
     mojo cpanify -u berov -p нещотайно Ado-0.25.tar.gz 
     Upload successful!
-
 </pre>
 
 
