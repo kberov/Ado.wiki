@@ -70,8 +70,11 @@ See [Build.PL](https://github.com/kberov/Ado/blob/d5119a94/Build.PL)
     t t/pod*
     #run all tests
      t
-    #prepare a distribution for uploading to CPAN
+    #prepare a distribution and upload to CPAN
     test_author && build_user_dist
+    mojo cpanify -u berov -p нещотайно Ado-0.25.tar.gz 
+    Upload successful!
+
 </pre>
 
 
@@ -93,5 +96,8 @@ that require fewer dependencies.
 <pre>
     #see "Add some aliases.." above
     build_user_dist
+    mojo cpanify -u berov -p нещотайно Ado-0.25.tar.gz 
+    Upload successful!
+
 </pre> 
 We may need to make this the default behaviour.
