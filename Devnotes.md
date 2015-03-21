@@ -99,4 +99,10 @@ that require fewer dependencies.
     Upload successful!
 
 </pre> 
-We may need to make this the default behaviour.
+
+## Re-flowing a pod document
+
+```
+perl -MMojo::Util -MText::Wrap -E \
+'Mojo::Util::spurt(fill("", "", Mojo::Util::slurp("lib/Ado/Manual.pod")),"lib/Ado/Manual.pod");'```
+Then fix the code examples.
