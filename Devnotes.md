@@ -103,8 +103,8 @@ that require fewer dependencies.
 ## Re-flowing a pod document
 
 ```
-perl -MMojo::Util -MText::Wrap -E \
-'Mojo::Util::spurt(fill("", "", Mojo::Util::slurp("lib/Ado/Manual.pod")),"lib/Ado/Manual.pod");'
+cat lib/Ado/Manual.pod | perl -MPod::Wrap -E \
+'$w=Pod::Wrap->new;$w->parse_from_filehandle' > lib/Ado/Manual.pod
 ```
 
 Then fix the code examples.
