@@ -104,5 +104,7 @@ that require fewer dependencies.
 
 ```
 perl -MMojo::Util -MText::Wrap -E \
-'Mojo::Util::spurt(fill("", "", Mojo::Util::slurp("lib/Ado/Manual.pod")),"lib/Ado/Manual.pod");'```
+'Mojo::Util::spurt(fill("", "", Mojo::Util::slurp("lib/Ado/Manual.pod")),"lib/Ado/Manual.pod");'
+```
+
 Then fix the code examples.
