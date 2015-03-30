@@ -85,8 +85,11 @@ In some cases you may wan to temporarily ignore some files
 git update-index --assume-unchanged etc/plugins/my_plugin.conf
 git update-index --assume-unchanged etc/ado.conf
 </pre>
-
-For details see [Ignoring versioned files](https://help.github.com/articles/ignoring-files#ignoring-versioned-files)
+Then you may want to restore the index:
+```
+git update-index --no-assume-unchanged  etc/ado.sqlite
+```
+For details see [Ignoring versioned files](https://help.github.com/articles/ignoring-files#ignoring-versioned-files), [git-update-index](https://www.kernel.org/pub/software/scm/git/docs/git-update-index.html)
 
 ## Releasing to CPAN
 
